@@ -4,6 +4,10 @@
   
 ![gaze count](https://komarev.com/ghpvc/?username=IntoxicatingLust&label=gaze%20count&color=602631&style=flat-square)
 
+
+![Uploading Untitled243_0001-26-07_20260602174425.png…]()
+
+
 readme is still a wip
 
 
