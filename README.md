@@ -5,7 +5,7 @@
 ![gaze count](https://komarev.com/ghpvc/?username=IntoxicatingLust&label=gaze%20count&color=602631&style=flat-square)
 
 
-![Uploading Untitled243_0001-26-07_20260602174425.png…]()
+<img width="3485" height="2488" alt="Untitled243_0001-26-07_20260602174425" src="https://github.com/user-attachments/assets/1aba5079-5fac-46e8-b033-6c822ad4c8d9" />
 
 
 readme is still a wip
